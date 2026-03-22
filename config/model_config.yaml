@@ -1,0 +1,20 @@
+providers:
+  openai:
+    chat_model: gpt-4o-mini
+    embedding_model: text-embedding-3-small
+    base_url: https://api.openai.com/v1
+
+  qwen:
+    chat_model: qwen-plus
+    embedding_model: text-embedding-v3
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+
+  zhipu:
+    chat_model: glm-4-flash
+    embedding_model: embedding-3
+    base_url: https://open.bigmodel.cn/api/paas/v4
+
+  local:
+    chat_model: your-local-model-name
+    embedding_model: your-local-embedding-model
+    base_url: http://127.0.0.1:8000/v1
